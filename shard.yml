@@ -1,0 +1,10 @@
+name: ara3929
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Interest & Loans Guide — interactive guide to interest & loans with worked examples, common traps and frequently asked questions (ARA 3929, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3929:
+    main: src/main.cr
